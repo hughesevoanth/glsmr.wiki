@@ -36,4 +36,4 @@ R code:
     	plot_obs_res_betas = FALSE,
   		pval_thresh = 0.05)
   		
- ![](../figures/plot_v1.png)
+ ![](figures/plot_v1.png)
