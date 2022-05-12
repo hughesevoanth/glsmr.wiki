@@ -176,7 +176,7 @@ To see the k-means profiles for a k of 3 (3 clusters) we will set the function p
 
 - The header of each cluster include the number of "n" outcome traits included in that cluster. 
 - The grey vertical bars are the 95% CI of all outcome values at that exposure value in that cluster.
-- 
+
 ![](https://github.com/hughesevoanth/glsmr/blob/main/figures/k3_kmean_plot.png)
 
 ### k of 6
