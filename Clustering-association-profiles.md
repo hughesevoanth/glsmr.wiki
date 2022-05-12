@@ -158,7 +158,7 @@ cluster_profiles() returns a list object that includes
 
 	myclusters$plots
 	
-![](../figures/silhouette_elbow.png)
+![](https://github.com/hughesevoanth/glsmr/blob/main/figures/silhouette_elbow.png)
 
 The average silhouette widths would suggest that a k of 3 the data best. But combined with the Scree like plot using the within cluster sum of squares perhaps the k of 6 is of interest as well. 
 
@@ -177,7 +177,7 @@ To see the k-means profiles for a k of 3 (3 clusters) we will set the function p
 - The header of each cluster include the number of "n" outcome traits included in that cluster. 
 - The grey vertical bars are the 95% CI of all outcome values at that exposure value in that cluster.
 - 
-![](../figures/k3_kmean_plot.png)
+![](https://github.com/hughesevoanth/glsmr/blob/main/figures/k3_kmean_plot.png)
 
 ### k of 6
 
@@ -187,7 +187,7 @@ To see the k-means profiles for a k of 3 (3 clusters) we will set the function p
 	                       exposure_name = "BMI",
 	                       col_count = 6 )
 
-![](../figures/k6_kmean_plot.png)
+![](https://github.com/hughesevoanth/glsmr/blob/main/figures/k6_kmean_plot.png)
 
 ### plot k2 -> k6
 	
@@ -213,4 +213,4 @@ To see the k-means profiles for a k of 3 (3 clusters) we will set the function p
 	  profile_plots[[4]] + profile_plots[[5]] +
 	  plot_layout(design = layout)
 	  
-![](../figures/k2_to_k6_kmean_plot.png)
+![](https://github.com/hughesevoanth/glsmr/blob/main/figures/k2_to_k6_kmean_plot.png)
